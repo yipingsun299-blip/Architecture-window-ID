@@ -1,0 +1,8 @@
+facade_env/
+yolo_venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.png
+!README_assets/
+results/
